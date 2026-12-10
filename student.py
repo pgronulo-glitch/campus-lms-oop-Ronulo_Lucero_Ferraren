@@ -1,17 +1,22 @@
 class StudentProfile:
-    def __init__(self, student_name, student_id):
+    def __init__(self, student_name, student_id, max_points):
         self.student_name = student_name
         self.student_id = student_id
+        self.max_points = max_points
         self.__total_score = 0
 
-        def add_points(self, points_earned, max_points):
-            if points_earned < 0:
-                raise ValueError("Cannot add negative points.")
+    def add_points(self, points):
+        self.__total_score += points
 
-            if self.__total_score + points_earned > max_points:
-                raise ValueError("Total score cannot exceed maximum points.")
+    def get_total_score(self):
+        return self.__total_score
 
-            self.__total_score += points_earned
+    def get_current_score(self):
+        return self.__total_score
 
-        def get_current_score(self):
-            return self.__total_score
+    def display_info(self):
+        print("\n===== STUDENT PROFILE =====")
+        print(f"Student Name: {self.student_name}")
+        print(f"Student ID: {self.student_id}")
+        print(f"Maximum Points: {self.max_points}")
+        print(f"Total Score: {self.__total_score}")
