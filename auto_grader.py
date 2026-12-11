@@ -6,10 +6,3 @@ class BatchGrader():
             
             score = assignments.grade_work()
             student_profile.add_points(score)
-
-            print(f"Points Earned: {score}")
-
-        print(
-            f"\nFinal Grade Processed! "
-            f"Total Score: {student_profile.get_current_score()}"
-        )
