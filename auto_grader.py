@@ -21,4 +21,4 @@ class BatchGrader:
             f"\nFinal Grade Processed! "
             f"Total Score: {student_profile.get_current_score()}"
         )
-T
+
