@@ -15,9 +15,7 @@ class BatchGrader:
 
             student_profile.add_points(score)
 
-            print(f"Points Earned: {score}")
-
         print(
-            f"\nFinal Grade Processed! "
-            f"Total Score: {student_profile.get_current_score()}"
+            f"\nFinal Grade Processed! Total Score: "
+            f"{student_profile.get_current_score()}"
         )
